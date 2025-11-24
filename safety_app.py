@@ -13,8 +13,8 @@ PHOTO_FOLDER = os.path.join(SAVE_FOLDER, "photos")
 os.makedirs(SAVE_FOLDER, exist_ok=True)
 os.makedirs(PHOTO_FOLDER, exist_ok=True)
 
-st.set_page_config(page_title="Safety Observation Checklist", layout="wide")
-st.title("📋 Safety Observation Checklist (Excel Style)")
+st.set_page_config(page_title="Safety Observation Report", layout="wide")
+st.title("📋 Safety Observation Report(Excel Style)")
 
 # ================= SINGLE-ROW HEADERS =================
 header_cols = st.columns([2,2,2,2,2,2,3,3,2,2,3])  # Adjust widths
